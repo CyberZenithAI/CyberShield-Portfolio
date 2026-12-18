@@ -1,271 +1,319 @@
 # 🛡️ CyberShield Portfolio
-## Junior Cybersecurity Analyst | SOC Analyst L1 | Blue Team | Threat Detection
+### Junior Cybersecurity Analyst | SOC Analyst L1 | Blue Team | Security Operations
 
-<div align="center">
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Blue%20Team-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SOC-Operations-00A86B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SIEM-Wazuh%20%7C%20Splunk-7B68EE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Platform-Linux-black?style=for-the-badge&logo=linux" />
+</p>
 
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Blue%20Team-blue)
-![SOC](https://img.shields.io/badge/SOC-Analyst%20L1-green)
-![SIEM](https://img.shields.io/badge/SIEM-Wazuh-orange)
-![Linux](https://img.shields.io/badge/Linux-Security-black)
-
-</div>
-
-
-# 👋 About Me
-
-Junior Cybersecurity Analyst focused on **Security Operations Center (SOC), Blue Team operations, threat detection and incident response**.
-
-I specialize in building defensive security environments, analyzing security events, investigating indicators of compromise (IoC), and implementing monitoring solutions using enterprise security tools.
-
-My approach combines:
-
-- Defensive security operations.
-- Network security.
-- Threat intelligence.
-- Security automation.
-- Ethical hacking fundamentals.
-
+<p align="center">
+  <b>Evidence-Driven Security | Threat Detection | Incident Investigation | Defensive Engineering</b>
+</p>
 
 ---
 
-# 🎯 Cybersecurity Focus Areas
+## 👨‍💻 Professional Profile
 
-## 🛡️ SOC Operations
+Junior Cybersecurity Analyst focused on Security Operations Center (SOC), defensive security engineering, threat detection, security monitoring, and incident investigation.
 
-Experience with:
+I develop practical cybersecurity environments and defensive solutions designed to improve visibility, identify suspicious activities, investigate security events, and strengthen endpoint and network security.
 
-- Security event monitoring.
-- Log analysis.
-- Alert triage.
-- Incident investigation.
+My technical approach combines hands-on security labs, SIEM technologies, threat intelligence, Linux security, network analysis, and security automation.
+
+**Core professional interests:**
+
+- Security Operations Center (SOC) operations.
+- Security Information and Event Management (SIEM).
+- Threat Detection and Incident Response.
+- Endpoint Detection and Monitoring.
+- Threat Intelligence and IOC investigation.
+- Network Security and Traffic Analysis.
+- Security Automation and Defensive Engineering.
+- Ethical Hacking and Vulnerability Assessment fundamentals.
+
+## 🎯 Core Cybersecurity Domains
+
+### 🛡️ 01. Security Operations & SIEM
+
+Practical experience and technical training in security monitoring and event investigation.
+
+**Capabilities:**
+- Centralized security log monitoring.
+- Security event analysis and correlation.
+- Alert triage and prioritization.
+- Authentication event investigation.
+- Suspicious activity identification.
+- Incident investigation fundamentals.
 - Detection engineering fundamentals.
 
-Tools:
-
+**Technologies:**
 - Wazuh SIEM.
 - Splunk fundamentals.
+- Linux authentication and system logs.
 - Windows Event Logs.
-- Linux security logs.
+- MITRE ATT&CK framework.
 
+### 🔍 02. Threat Detection & Intelligence
 
----
+Security investigation focused on identifying suspicious indicators and understanding potential threats.
 
-## 🔍 Threat Detection & Response
-
-Capabilities:
-
-- IOC investigation.
-- Malware behavior analysis fundamentals.
-- Network anomaly detection.
-- MITRE ATT&CK mapping.
+**Capabilities:**
+- Indicators of Compromise (IOC) investigation.
+- IP address and domain reputation analysis.
+- Suspicious URL investigation.
+- Malware analysis fundamentals.
+- Threat intelligence enrichment.
+- MITRE ATT&CK technique mapping.
 - Incident response workflow.
 
-
----
-
-## 🌐 Network Security
-
-Knowledge:
-
-- TCP/IP analysis.
-- VLAN segmentation.
-- Firewall concepts.
-- IDS/IPS fundamentals.
-- Network traffic analysis.
-
-Tools:
-
-- Wireshark.
-- Cisco Packet Tracer.
-- Nmap.
-
-
----
-
-# 🚀 Featured Security Projects
-
-
-## 🛡️ AetherGuard
-### Lightweight Linux EDR Agent
-
-A defensive Linux endpoint monitoring agent designed for:
-
-- Endpoint telemetry collection.
-- Network anomaly detection.
-- Behavioral analysis.
-- Automated defensive response.
-- Wazuh SIEM integration.
-
-Architecture:
-
-```
-Linux Endpoint
-
-      |
-      v
-
-AetherGuard Agent
-
-      |
-      v
-
-Detection Engine
-
-      |
-      v
-
-Wazuh SIEM
-
-      |
-      v
-
-SOC Analyst Investigation
-```
-
-
----
-
-## 🔐 SOC Lab - Wazuh Detection Environment
-
-Implemented security monitoring environment:
-
-Features:
-
-- Centralized log collection.
-- Authentication monitoring.
-- Brute-force detection.
-- Threat intelligence enrichment.
-- Alert investigation workflow.
-
-
-Technologies:
-
-- Wazuh.
-- Docker.
-- Linux.
+**Tools:**
 - VirusTotal.
 - AbuseIPDB.
+- AlienVault OTX.
+- URLhaus.
+- Security research platforms.
 
+### 🌐 03. Network & Infrastructure Security
+
+Understanding network communication, infrastructure security, and defensive network monitoring.
+
+**Technical knowledge:**
+- TCP/IP networking.
+- DNS and DHCP.
+- VLAN segmentation.
+- Firewall concepts and access control.
+- IDS/IPS fundamentals.
+- Network traffic analysis.
+- Network reconnaissance fundamentals.
+
+**Tools:**
+- Wireshark.
+- Nmap.
+- Cisco Packet Tracer.
+- Linux networking utilities.
+
+### 🐧 04. Linux & Endpoint Security
+
+Practical experience with Linux environments, system administration, and endpoint monitoring concepts.
+
+**Technical capabilities:**
+- Linux system administration.
+- Authentication log analysis.
+- SSH security monitoring.
+- Service and process monitoring.
+- File and system activity investigation.
+- Endpoint telemetry collection.
+- Defensive security automation.
 
 ---
 
-## 🎣 PhishGuard AI
+## 🚀 Featured Cybersecurity Projects
 
-Email security project focused on:
+### 🛡️ AetherGuard
+**Lightweight Linux Endpoint Detection & Monitoring Agent**
 
-- Phishing detection.
-- Email analysis.
+A defensive Linux endpoint monitoring project designed to collect system telemetry, identify suspicious behavior, and integrate endpoint security visibility with centralized monitoring solutions.
+
+**Core objectives:**
+- Endpoint telemetry collection.
+- Suspicious activity monitoring.
+- Network anomaly detection.
+- Behavioral analysis fundamentals.
+- Automated defensive response capabilities.
+- Wazuh SIEM integration.
+
+**Proposed architecture:**
+
+```text
+┌──────────────────────────┐
+│     Linux Endpoint       │
+└────────────┬─────────────┘
+             │
+             ▼
+┌──────────────────────────┐
+│    AetherGuard Agent     │
+│  Endpoint Telemetry      │
+└────────────┬─────────────┘
+             │
+             ▼
+┌──────────────────────────┐
+│     Detection Engine     │
+│  Behavioral Monitoring   │
+└────────────┬─────────────┘
+             │
+             ▼
+┌──────────────────────────┐
+│       Wazuh SIEM         │
+│  Centralized Monitoring  │
+└────────────┬─────────────┘
+             │
+             ▼
+┌──────────────────────────┐
+│     SOC Investigation    │
+│  Detection & Response    │
+└──────────────────────────┘
+```
+
+**Technology stack:** Linux | Python | Wazuh | Security Monitoring
+
+---
+
+### 🔐 SOC Lab — Wazuh Security Monitoring Environment
+
+**Practical SIEM deployment and security event investigation.**
+
+A hands-on defensive security environment designed to simulate SOC monitoring activities and investigate suspicious authentication behavior.
+
+**Implemented capabilities:**
+- Centralized log collection.
+- Linux authentication monitoring.
+- SSH brute-force detection scenarios.
+- Security alert analysis.
 - Threat intelligence enrichment.
-- SOC workflow automation.
+- Detection and investigation workflow.
+- Security event visualization.
 
-Technologies:
+**Technology stack:**
 
-- Python.
-- Docker.
-- APIs.
-- AI-assisted analysis.
+`Wazuh` `Docker` `Linux` `VirusTotal` `AbuseIPDB`
 
+**Investigation workflow:**
+
+```text
+Log Collection
+      ↓
+Event Monitoring
+      ↓
+Detection & Correlation
+      ↓
+Alert Triage
+      ↓
+IOC Investigation
+      ↓
+Incident Analysis
+      ↓
+Documentation
+```
 
 ---
 
-# 🧰 Technical Stack
+### 🎣 PhishGuard AI
+**AI-Assisted Email Security & Phishing Analysis**
 
+A cybersecurity project focused on improving email threat analysis through automated inspection, threat intelligence enrichment, and AI-assisted security workflows.
 
-## Defensive Security
+**Core objectives:**
+- Phishing email detection.
+- Suspicious URL and domain analysis.
+- Email threat investigation.
+- Threat intelligence integration.
+- Automated analysis workflows.
+- AI-assisted security classification.
 
-| Category | Tools |
-|-|-|
-| SIEM | Wazuh, Splunk |
-| Monitoring | Linux Logs, Windows Events |
-| Threat Intelligence | VirusTotal, AbuseIPDB, OTX |
-| Network Analysis | Wireshark |
-| Detection | MITRE ATT&CK, Sigma concepts |
+**Technology stack:**
 
+`Python` `Docker` `REST APIs` `AI` `Threat Intelligence`
 
-## Offensive Security Fundamentals
+**Security focus:** Email Security | Phishing Detection | Threat Intelligence | SOC Automation
 
-| Category | Tools |
-|-|-|
-| Recon | Nmap |
+---
+
+## 🧰 Technical Arsenal
+
+| Security Domain | Technologies & Tools |
+|---|---|
+| SIEM & Monitoring | Wazuh, Splunk |
+| Threat Intelligence | VirusTotal, AbuseIPDB, OTX, URLhaus |
+| Endpoint Security | Linux, Windows Event Logs |
+| Network Analysis | Wireshark, TCP/IP |
+| Network Security | Cisco Packet Tracer, VLAN, ACL |
+| Reconnaissance | Nmap |
 | Web Security | Burp Suite |
-| Testing | Metasploit |
-| OSINT | Security Research Tools |
-
+| Security Testing | Metasploit fundamentals |
+| OSINT | Security research tools |
+| Automation | Python, Bash fundamentals |
+| Infrastructure | Docker, Linux, Windows Server |
+| Detection Framework | MITRE ATT&CK, Sigma concepts |
 
 ---
 
-# 🎓 Certifications & Training
+## 🎓 Certifications & Professional Training
 
+### Cisco Networking Academy
+- Junior Cybersecurity Analyst.
+- Cybersecurity Fundamentals.
+- Network Security Foundations.
+- Cyber Threat Management.
+- Ethical Hacking.
+- Network Defense.
 
-## Cisco Networking Academy
-
-Completed:
-
-- Junior Cybersecurity Analyst
-- Cybersecurity Fundamentals
-- Network Security Foundations
-
-
-## Additional Security Training
-
-- Security Blue Team pathway.
+### Security Blue Team
+- Blue Team learning pathway.
 - SOC Analyst training.
 - Threat Intelligence.
+- Security Operations fundamentals.
+- Defensive security investigation.
+
+### Additional Technical Training
+- Security Operations Center.
 - Cloud Security Fundamentals.
+- Linux Security.
+- Network Infrastructure.
+- Incident Response fundamentals.
 
+*Credentials and training listed according to completed coursework and verifiable achievements.*
 
 ---
 
-# 📊 Security Skills Matrix
+## 📊 Cybersecurity Competency Matrix
 
-| Domain | Level |
-|-|-|
+| Domain | Current Positioning |
+|---|---|
 | SOC Monitoring | Junior |
-| SIEM Operations | Junior+ |
-| Threat Intelligence | Junior+ |
+| SIEM Operations | Junior / Developing |
+| Threat Intelligence | Junior / Developing |
 | Incident Response | Junior |
-| Network Security | Junior+ |
-| Linux Security | Junior+ |
-| Security Automation | Junior |
+| Network Security | Junior / Developing |
+| Linux Security | Junior / Developing |
+| Security Automation | Developing |
+| Endpoint Monitoring | Developing |
+| Detection Engineering | Developing |
+| Ethical Hacking | Fundamentals |
 
-
----
-
-# 🧠 Security Philosophy
-
-> "Security is not only detecting attacks, but understanding behavior, reducing risk and improving resilience."
-
-I focus on building practical defensive solutions based on:
-
-- Continuous monitoring.
-- Evidence-based investigation.
-- Automation.
-- Security engineering principles.
-
+*Self-assessment based on practical projects, technical training, and current development.*
 
 ---
 
-# 📫 Contact
+## 🧠 Security Engineering Philosophy
 
+> "Effective cybersecurity starts with visibility, continues with evidence-driven investigation, and improves through continuous detection and response."
 
-LinkedIn:
-https://linkedin.com/in/joaquin_ocampo_cibersecurity
+My approach to defensive security is built around five principles:
 
-
-Portfolio:
-https://cyberzenithai.github.io/CyberShield-Portfolio/
-
-
-GitHub:
-https://github.com/CyberZenithAI
-
+1. **Visibility:** Establish reliable monitoring across systems and infrastructure.
+2. **Detection:** Identify suspicious behavior through logs, indicators, and security events.
+3. **Investigation:** Analyze evidence before drawing conclusions.
+4. **Response:** Apply appropriate defensive actions to reduce security risks.
+5. **Improvement:** Continuously refine monitoring, detection, and security controls.
 
 ---
 
-<div align="center">
+## 📫 Professional Contact & Links
 
-**Evidence-driven cybersecurity portfolio**
+| Platform | Link |
+|---|---|
+| LinkedIn | [Professional Profile](https://linkedin.com/in/joaquin_ocampo_cibersecurity) |
+| GitHub | [CyberZenithAI](https://github.com/CyberZenithAI) |
+| Portfolio | [CyberShield Portfolio](https://cyberzenithai.github.io/CyberShield-Portfolio/) |
 
-Projects | Labs | Detection Engineering | SOC Operations
+---
 
-</div>
+<p align="center">
+  <b>CYBERSHIELD PORTFOLIO</b>
+  <br/>
+  Defensive Security • SOC Operations • Threat Detection • Security Engineering
+  <br/><br/>
+  <i>Building practical security solutions through continuous learning and evidence-driven engineering.</i>
+</p>
