@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>**IT Support | Cybersecurity | SOC/NOC | Pentesting | AI Security**</b>
+  <b>IT Support | Cybersecurity | SOC/NOC | Pentesting | AI Security</b>
 </p>
 
 ---
