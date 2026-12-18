@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>Evidence-Driven Security | Threat Detection | Incident Investigation | Defensive Engineering</b>
+  <b>**IT Support Engineering | Cybersecurity | SOC/NOC Operations | Penetration Testing | Ethical Hacking | Offensive & Defensive AI Agents**</b>
 </p>
 
 ---
