@@ -280,7 +280,7 @@ A cybersecurity project focused on improving email threat analysis through autom
 | Security Automation | Developing |
 | Endpoint Monitoring | Developing |
 | Detection Engineering | Developing |
-| Ethical Hacking | Fundamentals |
+| Ethical Hacking | Junior |
 
 *Self-assessment based on practical projects, technical training, and current development.*
 
