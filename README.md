@@ -1,7 +1,6 @@
 # 🛡️ CyberShield Portfolio
 ### Junior Cybersecurity Analyst | SOC Analyst L1 | Blue Team | Security Operations
 
-```html
 <p align="center">
   <img src="https://img.shields.io/badge/IT-Technology-0078D4?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Cybersecurity-Blue%20%26%20Red%20Team-00A86B?style=for-the-badge" />
@@ -9,7 +8,6 @@
   <img src="https://img.shields.io/badge/Pentesting-Ethical%20Hacking-DC143C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/AI-Agents%20Offensive%20%26%20Defensive-black?style=for-the-badge" />
 </p>
-```
 
 <p align="center">
   <b>Evidence-Driven Security | Threat Detection | Incident Investigation | Defensive Engineering</b>
