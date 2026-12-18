@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>**IT Support Engineering | Cybersecurity | SOC/NOC Operations | Penetration Testing | Ethical Hacking | Offensive & Defensive AI Agents**</b>
+  <b>**IT Support | Cybersecurity | SOC/NOC | Pentesting | AI Security**</b>
 </p>
 
 ---
