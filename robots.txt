@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cyberzenithai.github.io/sitemap.xml
