@@ -1,1374 +1,386 @@
 <!DOCTYPE html>
-<html lang="es-PE">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Joaquín Ocampo | Soporte TI e Infraestructura | Ciberseguridad | SOC | Linux</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     
-    <!-- Headers de seguridad mejorados -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'self' https://formspree.io; object-src 'none'; img-src 'self' data: https:; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; script-src 'self'; connect-src 'self' https://formspree.io; frame-src https://maps.google.com https://www.google.com">
+    <!-- SEGURIDAD WEB: Content Security Policy (CSP) Estricto -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
 
-    <!-- Enlaces a recursos externos -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
-
-    <!-- ========== METADATOS SEO OPTIMIZADOS ========== -->
-    <meta name="description" content="🛡️ Joaquín Ocampo - Estudiante de Ingeniería de Soporte TI en SENATI (5/6, finalización prevista 2027) | Red Hat Academy | Linux SysAdmin | Redes | Ciberseguridad | SOC | Lima, Perú">
-    <meta name="keywords" content="ciberseguridad, ethical hacker, pentesting, analista SOC, Kali Linux, Cisco, Splunk, Power BI, Excel Avanzado, Inteligencia Artificial, seguridad informática, redes, Lima Perú, SENATI, Wazuh, DVWA, Windows Server, Packet Tracer, seguridad ofensiva, seguridad defensiva, LetsDefend, Security Blue Team, SOC HomeLab">
-    <meta name="author" content="Joaquín Ocampo">\n    <meta name="color-scheme" content="dark">
+    <!-- SEO SENIOR EXPERTO -->
+    <title>Joaquin Ocampo | Purple Team Analyst & SOC Engineer | Lima, Perú</title>
+    <meta name="description" content="Portafolio de Joaquin Ocampo, Analista de Ciberseguridad (Purple Team) y SOC Analyst en Lima, Perú. Especializado en Wazuh, Splunk, Pentesting Web (OWASP), Hardening de Active Directory y automatización con Python/Bash. Estudiante de Ingeniería de Soporte TI en SENATI.">
+    <meta name="keywords" content="Joaquin Ocampo, Ciberseguridad Perú, SOC Analyst, Purple Team, Pentesting Web, Wazuh, Splunk, SENATI, Ethical Hacking, Lima, Blue Team, Red Team, MITRE ATT&CK, ISO 27001">
+    <meta name="author" content="Joaquin Ocampo">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    <link rel="canonical" href="https://cyberzenithai.github.io/CyberShield-Portfolio">
-    
-    <!-- Open Graph optimizado para redes sociales -->
-    <meta property="og:title" content="Joaquín Ocampo | Soporte TI e Infraestructura | Linux | Ciberseguridad">
-    <meta property="og:description" content="Estudiante de Ingeniería de Soporte TI en SENATI (5/6; finalización prevista en 2027), con formación Red Hat Academy en System Administration I y II, redes, Linux y ciberseguridad. Portafolio técnico con proyectos prácticos.">
+    <link rel="canonical" href="https://cyberzenithai.github.io/">
+
+    <!-- OPEN GRAPH (Para LinkedIn, Twitter, Facebook) -->
+    <meta property="og:title" content="Joaquin Ocampo | Purple Team & SOC Analyst">
+    <meta property="og:description" content="Visión integral de ciberseguridad: Administrar, Atacar y Defender. Especialista en Wazuh, Splunk, Pentesting y Hardening.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://cyberzenithai.github.io/CyberShield-Portfolio">
-    <meta property="og:image" content="https://cyberzenithai.github.io/CyberShield-Portfolio/assets/img/og-image.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:site_name" content="Portfolio Joaquín Ocampo - Ciberseguridad">
+    <meta property="og:url" content="https://cyberzenithai.github.io/">
+    <meta property="og:image" content="https://cyberzenithai.github.io/og-image.jpg"> <!-- Reemplazar con tu foto profesional -->
     <meta property="og:locale" content="es_PE">
 
-    <!-- Metadatos adicionales para SEO técnico -->
-    <meta name="theme-color" content="#049fd9">
-    <meta name="msapplication-TileColor" content="#049fd9">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
+    <!-- TWITTER CARD -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Joaquin Ocampo | Purple Team & SOC Analyst">
+    <meta name="twitter:description" content="Portafolio profesional de Ciberseguridad, SOC y Pentesting en Lima, Perú.">
 
-    <!-- Datos estructurados Schema.org optimizados -->
+    <!-- FUENTES OPTIMIZADAS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <!-- SCHEMA.ORG JSON-LD (Ingeniería Inversa para Google y Reclutadores) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
-      "name": "Joaquín Ocampo",
-      "url": "https://cyberzenithai.github.io/CyberShield-Portfolio",
-      "image": "https://cyberzenithai.github.io/CyberShield-Portfolio/assets/img/profile.jpg",
-      "jobTitle": "Estudiante de Ingeniería de Soporte TI | Linux System Administration | Ciberseguridad",
+      "name": "Joaquin Ocampo",
+      "jobTitle": "Purple Team Analyst & SOC Engineer",
+      "url": "https://cyberzenithai.github.io/",
+      "image": "https://cyberzenithai.github.io/profile.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/in/joaquin-ocampo",
+        "https://github.com/CyberZenithAI"
+      ],
       "worksFor": {
         "@type": "Organization",
-        "name": "Cisco Networking Academy"
+        "name": "SENATI"
       },
-      "alumniOf": {
-        "@type": "EducationalOrganization",
-        "name": "SENATI",
-        "description": "Servicio Nacional de Adiestramiento en Trabajo Industrial"
-      },
-      "hasCredential": [
+      "alumniOf": [
         {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Red Hat Academy - System Administration I",
-          "credentialCategory": "Formación académica completada",
-          "recognizedBy": {"@type": "Organization", "name": "Red Hat Academy"}
+          "@type": "CollegeOrUniversity",
+          "name": "SENATI",
+          "degree": "Ingeniería de Soporte TI"
         },
         {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Red Hat Academy - System Administration II",
-          "credentialCategory": "Formación académica completada",
-          "recognizedBy": {"@type": "Organization", "name": "Red Hat Academy"}
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Cisco Certified Network Associate (CCNA)",
-          "credentialCategory": "Professional Certification",
-          "competencyRequired": "Redes Cisco, Routing, Switching"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Cisco Ethical Hacking",
-          "credentialCategory": "Professional Certification",
-          "competencyRequired": "Pentesting, Seguridad Ofensiva"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Cisco Cybersecurity Essentials",
-          "credentialCategory": "Professional Certification",
-          "competencyRequired": "Fundamentos de Ciberseguridad"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Introduction to Modern AI",
-          "credentialCategory": "Professional Certification",
-          "competencyRequired": "Inteligencia Artificial, Chatbots, Computer Vision"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Seguridad de Terminales",
-          "credentialCategory": "Professional Certification",
-          "competencyRequired": "Endpoint Security, Protección de Dispositivos"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "LetsDefend Phishing Expert",
-          "credentialCategory": "Professional Certification",
-          "competencyRequired": "Análisis de Correos de Phishing"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "LetsDefend SOC Member",
-          "credentialCategory": "Professional Certification",
-          "competencyRequired": "Fundamentos de Operaciones SOC"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "LetsDefend Network Cable",
-          "credentialCategory": "Professional Certification",
-          "competencyRequired": "Fundamentos de Redes"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "LetsDefend PCAP Analysis",
-          "credentialCategory": "Professional Certification",
-          "competencyRequired": "Análisis de Trazas de Red PCAP"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "LetsDefend Sigma",
-          "credentialCategory": "Professional Certification",
-          "competencyRequired": "Detección de Amenazas con Sigma"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Power BI",
-          "credentialCategory": "Professional Certification",
-          "competencyRequired": "Introducción a Análisis de Datos, Dashboards"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Excel Avanzado",
-          "credentialCategory": "Professional Certification",
-          "competencyRequired": "Análisis de Datos, Macros, Funciones Avanzadas"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Security Blue Team - Introduction to Pentesting",
-          "credentialCategory": "Professional Certification",
-          "competencyRequired": "Fundamentos de Pruebas de Penetración, Metodologías"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Security Blue Team - Introduction to OSINT",
-          "credentialCategory": "Professional Certification",
-          "competencyRequired": "Inteligencia de Fuentes Abiertas, Investigación Digital"
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad Nacional de Ingeniería",
+          "degree": "Especialización en Ciberseguridad, IA y Cloud"
         }
       ],
-      "description": "Estudiante de Ingeniería de Soporte TI en SENATI (5/6 semestres en 2026; finalización prevista en 2027), con formación en administración Linux mediante Red Hat Academy System Administration I y II, redes y ciberseguridad. Experiencia práctica en Kali Linux, DVWA, Splunk, Power BI e Inteligencia Artificial.",
+      "knowsAbout": ["SOC Operations", "Wazuh", "Splunk", "Pentesting Web", "Active Directory Hardening", "Python", "Bash", "MITRE ATT&CK", "ISO 27001"],
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Lima",
-        "addressRegion": "Lima",
         "addressCountry": "Perú"
       },
-      "knowsAbout": [
-        "Ciberseguridad",
-        "Ethical Hacking",
-        "Pentesting",
-        "Kali Linux",
-        "Analista SOC",
-        "Redes Cisco",
-        "Splunk",
-        "Wazuh",
-        "Power BI",
-        "Excel Avanzado",
-        "Inteligencia Artificial",
-        "Windows Server",
-        "Packet Tracer",
-        "DVWA",
-        "Seguridad Ofensiva",
-        "Seguridad Defensiva",
-        "Respuesta a Incidentes",
-        "LetsDefend",
-        "Análisis PCAP",
-        "Phishing Analysis",
-        "Security Blue Team",
-        "OSINT",
-        "Suricata",
-        "Snort"
-      ],
-      "knowsLanguage": "Español",
-      "mainEntityOfPage": "https://cyberzenithai.github.io/CyberShield-Portfolio",
-      "sameAs": [
-        "https://www.linkedin.com/in/joaqunin-ocampo-cibersecurity",
-        "https://github.com/cyberzenithai",
-        "https://app.letsdefend.io/user/joaquin-ocampo"
-      ]
+      "email": "mailto:webdev.student123@outlook.com"
     }
     </script>
-
-    <!-- Datos estructurados adicionales para Buscador de Trabajo -->
-    
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
-
-    <link rel="stylesheet" href="assets/css/01-core.css">
-    <link rel="stylesheet" href="assets/css/02-components.css">
-    <link rel="stylesheet" href="assets/css/03-responsive.css">
-
 </head>
 <body>
-    <div class="cyber-bg"></div>
-    <div class="cyber-grid"></div>
-    
-    <!-- Barra de seguridad mejorada -->
-    <div class="security-bar">
-        <i class="fas fa-shield-alt"></i> CONEXIÓN SEGURA - PORTAFOLIO DESARROLLADO CON MEDIDAS DE CIBERSEGURIDAD AVANZADAS
-    </div>
-    
-    <!-- Header mejorado con enfoque persuasivo -->
-    <header>
-        <div class="header-content">
-            <h1 class="name">Joaquín Ocampo</h1>
+    <!-- Navegación -->
+    <nav class="navbar" role="navigation" aria-label="Navegación principal">
+        <div class="container nav-container">
+            <a href="#" class="logo" aria-label="Inicio">JOAQUIN<span class="accent">.SEC</span></a>
+            <button class="mobile-menu-btn" aria-label="Abrir menú" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#about">Sobre Mí</a></li>
+                <li><a href="#skills">Arsenal Técnico</a></li>
+                <li><a href="#projects">Laboratorios & Proyectos</a></li>
+                <li><a href="#experience">Trayectoria</a></li>
+                <li><a href="#contact" class="btn-primary">Contactar</a></li>
+            </ul>
+        </div>
+    </nav>
 
-            <p class="tagline">
-                <span class="highlight">Soporte TI</span> | 
-                <span class="highlight">Linux SysAdmin</span> | 
-                <span class="highlight">Infraestructura de Redes</span> | 
-                <span class="highlight">Cisco & Splunk</span> |
-                <span class="highlight">Inteligencia Artificial</span>
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="container hero-content">
+            <p class="terminal-text">> Iniciando protocolo de presentación...</p>
+            <h1 class="glitch" data-text="Joaquin Ocampo">Joaquin Ocampo</h1>
+            <h2 class="subtitle">Purple Team Analyst | SOC Engineer | Ethical Hacker</h2>
+            <p class="hero-description">
+                Fusiono la administración de sistemas (Sysadmin), la simulación de ataques (Red Team) y la defensa proactiva (Blue Team) para reducir la superficie de ataque y optimizar el MTTR en entornos corporativos.
             </p>
-
-            <div class="certification-badges">
-                <div class="badge">
-                    <i class="fas fa-certificate"></i> Cisco Ethical Hacking
-                </div>
-                <div class="badge">
-                    <i class="fas fa-certificate"></i> Cisco Cybersecurity
-                </div>
-                <div class="badge">
-                    <i class="fas fa-robot"></i> Introduction to Modern AI
-                </div>
-                <div class="badge">
-                    <i class="fas fa-chart-bar"></i> Power BI & Excel Avanzado
-                </div>
-                <div class="badge">
-                    <i class="fas fa-shield-alt"></i> Security Blue Team
-                </div>
-                <div class="english-badge">
-                    <i class="fas fa-language"></i> Inglés A2 EFSET
-                </div>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">Ver Laboratorios (GitHub)</a>
+                <a href="https://www.linkedin.com/in/joaquin-ocampo" target="_blank" rel="noopener noreferrer" class="btn-secondary">Perfil de LinkedIn</a>
             </div>
-            
-            <div class="value-proposition">
-                <p>Implemento <strong>soluciones de red seguras</strong> y <strong>sistemas de monitorización</strong> que protegen infraestructuras críticas contra amenazas cibernéticas, complementado con <strong>análisis de datos</strong> y aplicaciones de <strong>inteligencia artificial</strong> para optimización de procesos.</p>
-            </div>
-            
-            <div class="contact-info">
-                <div class="contact-item">
-                    <i class="fas fa-envelope"></i> webdev.student123@outlook.com
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-phone"></i>
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-map-marker-alt"></i> Lima, Perú
-                </div>
-            </div>
-            
-            <div class="header-actions">
-                <a href="assets/docs/CV_Joaquin-ocampo.pdf" class="download-cv" download>
-                    <i class="fas fa-download"></i> Descargar CV
-                </a>
-                <a href="#contact" class="contact-cta">
-                    <i class="fas fa-paper-plane"></i> Contáctame
-                </a>
+            <div class="status-badge">
+                <span class="status-dot"></span> Open to Work: SOC L1 / Pentester Jr / IT Security (Lima, Híbrido/Remoto)
             </div>
         </div>
     </header>
-    
-    <!-- Menú de navegación mejorado -->
-    <div class="nav-container">
-        <nav>
-            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            
-            <div class="nav-links" id="navLinks">
-                <a href="#about" class="active">Sobre Mí</a>
-                <a href="#education">Formación</a>
-                <a href="#skills">Habilidades</a>
-                <a href="#projects">Proyectos</a>
-                <a href="#certifications">Certificaciones</a>
-                <a href="#contact">Contacto</a>
-            </div>
-            
-            <div class="social-icons">
-                <a href="https://www.linkedin.com/in/joaqunin-ocampo-cibersecurity" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-linkedin-in"></i>
-                </a>
-                <a href="https://github.com/CyberZenithAI" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="https://app.letsdefend.io/user/hackerpro" aria-label="LetsDefend" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-shield-virus"></i>
-                </a>
-            </div>
-        </nav>
-    </div>
-    
-    <main>
-        <!-- Sección Sobre Mí mejorada -->
-        <section id="about">
-            <h2 class="section-title"><i class="fas fa-user-secret"></i> Sobre Mí</h2>
-            
-            <div class="about-content">
+
+    <!-- Sobre Mí -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="accent">#</span> Sobre Mí</h2>
+            <div class="about-grid">
                 <div class="about-text">
-                    <p class="intro">Soy estudiante de <strong>Ingeniería de Soporte TI en SENATI, actualmente en el 5.º de 6 semestres (2026)</strong>, con finalización prevista para 2027. Me enfoco en administración de sistemas, infraestructura de redes y ciberseguridad. Combino conocimientos académicos sólidos con experiencia práctica en proyectos reales, análisis de datos e inteligencia artificial.</p>
-                    
-                    <div class="expertise-areas">
-                        <div class="expertise-item">
-                            <i class="fas fa-network-wired"></i>
-                            <h3>Infraestructura de Redes</h3>
-                            <p>Diseño e implementación de redes corporativas seguras usando tecnologías Cisco</p>
-                        </div>
-                        <div class="expertise-item">
-                            <i class="fas fa-shield-alt"></i>
-                            <h3>Ciberseguridad</h3>
-                            <p>Protección de sistemas y detección de vulnerabilidades con herramientas especializadas</p>
-                        </div>
-                        <div class="expertise-item">
-                            <i class="fas fa-robot"></i>
-                            <h3>Inteligencia Artificial</h3>
-                            <p>Aplicación de IA moderna en procesos de seguridad y optimización</p>
-                        </div>
-                    </div>
-                    
-                    <div class="quote">
-                        <i class="fas fa-quote-left"></i>
-                        <p>Mi enfoque combina el conocimiento técnico con la curiosidad constante. Utilizo herramientas como <strong>Nmap, Metasploit y Wireshark</strong> para pruebas de vulnerabilidad, y he implementado dominios funcionales en <strong>Windows Server 2016</strong> con políticas de seguridad avanzadas. Practico continuamente en plataformas como <strong>LetsDefend</strong> y <strong>Security Blue Team</strong> para mejorar mis habilidades en análisis SOC y respuesta a incidentes. Complemento mi perfil técnico con <strong>Power BI, Excel Avanzado</strong> y aplicaciones de <strong>Inteligencia Artificial moderna</strong> para análisis de datos de seguridad.</p>
-                    </div>
-                    
-                    <div class="learning-path">
-                        <h3>Mi Camino de Aprendizaje</h3>
-                        <p>Actualmente completando la carrera de <strong>Analista Junior de Ciberseguridad</strong> en Cisco (1 cursos restantes de 6). Mi formación combina:</p>
-                        <ul>
-                            <li><i class="fas fa-check"></i> <strong>Educación formal</strong> en SENATI (Ingeniería de Soporte TI)</li>
-                            <li><i class="fas fa-check"></i> <strong>Certificaciones especializadas</strong> de Cisco Networking Academy</li>
-                            <li><i class="fas fa-check"></i> <strong>Práctica en plataformas</strong> como LetsDefend y Security Blue Team para habilidades SOC</li>
-                            <li><i class="fas fa-check"></i> <strong>Análisis de datos</strong> con Power BI y Excel Avanzado</li>
-                            <li><i class="fas fa-check"></i> <strong>Inteligencia Artificial</strong> aplicada a procesos de seguridad</li>
-                            <li><i class="fas fa-check"></i> <strong>Proyectos prácticos</strong> que aplican teoría a escenarios reales</li>
-                            <li><i class="fas fa-check"></i> <strong>Autoaprendizaje continuo</strong> en tecnologías emergentes</li>
-                        </ul>
-                    </div>
+                    <p>
+                        Soy un profesional en formación de <strong>Ingeniería de Soporte TI en SENATI</strong> (2027) con especialización en Ciberseguridad, IA y Cloud por la <strong>UNI</strong>. Mi enfoque no es solo "configurar herramientas", sino entender el ciclo de vida completo de la seguridad.
+                    </p>
+                    <p>
+                        He diseñado y operado laboratorios empresariales (Purple Team) donde aplico <strong>CIS Benchmarks</strong> para reducir un 85% la superficie de ataque, configuro reglas de detección en <strong>Wazuh/Splunk</strong> mapeadas a <strong>MITRE ATT&CK</strong>, y ejecuto auditorías web bajo la metodología <strong>OWASP Top 10</strong>.
+                    </p>
+                    <ul class="about-list">
+                        <li>🎯 <strong>Objetivo:</strong> Integrarme a equipos de SOC, AppSec o Pentesting en Banca, Minería o Consultoría.</li>
+                        <li>🌍 <strong>Ubicación:</strong> Lima, Perú (Disponible Presencial, Híbrido o Remoto LATAM).</li>
+                        <li>🤝 <strong>Comunidad:</strong> Participante activo en BurpSuite Day Perú, C3Conf y KipuCon.</li>
+                    </ul>
                 </div>
-
-                <div class="terminal-container">
-                    <div class="terminal-header">
-                        <div class="terminal-dots">
-                            <div class="terminal-dot dot-red"></div>
-                            <div class="terminal-dot dot-yellow"></div>
-                            <div class="terminal-dot dot-green"></div>
-                        </div>
-                        <div>terminal@portfolio:~</div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>85%</h3>
+                        <p>Reducción de Superficie de Ataque (CIS Benchmarks)</p>
                     </div>
-                    <div class="terminal-content">
-                        <div><span class="prompt">$</span> whoami</div>
-                        <div>Estudiante_Ingenieria_TI | Especialista_Redes_Seguridad | AI_Enthusiast</div>
-                        <div><span class="prompt">$</span> education --current</div>
-                        <div>> SENATI - Ingeniería de Soporte TI (5/6; finalización prevista 2027)</div>
-                        <div><span class="prompt">$</span> certifications --platforms</div>
-                        <div>> Cisco: Ethical Hacking, Cybersecurity, Networking, IoT, Linux, Modern AI</div>
-                        <div>> LetsDefend: Phishing Expert, SOC Member, PCAP Analysis</div>
-                        <div>> Security Blue Team: Pentesting, OSINT</div>
-                        <div>> Clasefix: Power BI (Básico), Excel Avanzado</div>
-                        <div><span class="prompt">$</span> cisco_cybersec_path --progress</div>
-                        <div>> Junior Cybersecurity Analyst: 5/6 cursos completados</div>
-                        <div>> Pendientes: Network Defense, Cyber Threat Management</div>
-                        <div>> Examen Final: Junior Cybersecurity Analyst Career Path Exam</div>
-                        <div><span class="prompt">$</span> skills --level</div>
-                        <div>Redes Cisco: ██████████ 90%</div>
-                        <div>Ciberseguridad: █████████░ 85%</div>
-                        <div>Power BI: █████░░░░░ 50%</div>
-                        <div>Excel Avanzado: ████████░░ 80%</div>
-                        <div>Inteligencia Artificial: ██████░░░░ 60%</div>
-                        <div>Windows Server: ████████░░ 80%</div>
-                        <div>Linux: ████████░░ 80%</div>
-                        <div>Análisis SOC: ████████░░ 80%</div>
-                        <div><span class="prompt">$</span> <span class="typing-cursor">_</span></div>
+                    <div class="stat-card">
+                        <h3>&lt; 5 min</h3>
+                        <p>MTTR en Respuesta a Incidentes (Automatización Bash/Python)</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>15+</h3>
+                        <p>Certificaciones Técnicas (Cisco, Red Hat, LetsDefend, SBT)</p>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Sección Formación mejorada -->
-        <section id="education">
-            <h2 class="section-title"><i class="fas fa-graduation-cap"></i> Formación Académica</h2>
+    <!-- Skills / Arsenal Técnico -->
+    <section id="skills" class="section bg-darker">
+        <div class="container">
+            <h2 class="section-title"><span class="accent">#</span> Arsenal Técnico</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>🛡️ Blue Team / SOC</h3>
+                    <ul>
+                        <li>Wazuh SIEM & Splunk</li>
+                        <li>Análisis de Logs & PCAP (Wireshark)</li>
+                        <li>MITRE ATT&CK & Detección de Amenazas</li>
+                        <li>Phishing Analysis & Email Security</li>
+                        <li>Respuesta a Incidentes (IR)</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>⚔️ Red Team / Auditoría</h3>
+                    <ul>
+                        <li>Pentesting Web (OWASP Top 10, Burp Suite)</li>
+                        <li>Active Directory Attacks (Kerberoasting, PtH)</li>
+                        <li>OSINT & Attack Surface Mapping</li>
+                        <li>Metodologías PTES & NIST SP 800-115</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>⚙️ Sysadmin & Redes</h3>
+                    <ul>
+                        <li>Windows Server (AD, GPO, DNS, LAPS)</li>
+                        <li>Linux (RHEL, Ubuntu, Hardening)</li>
+                        <li>Cisco (VLANs, ACLs, OSPF, DHCP Snooping)</li>
+                        <li>Docker & Virtualización</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>🤖 Automatización & GRC</h3>
+                    <ul>
+                        <li>Python, Bash Scripting, PowerShell</li>
+                        <li>ISO 27001 & NIST Frameworks</li>
+                        <li>Gestión de Vulnerabilidades (CVE)</li>
+                        <li>IA aplicada a Threat Detection</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="accent">#</span> Laboratorios & Proyectos Públicos</h2>
+            <p class="section-subtitle">Proyectos documentados y con código disponible en GitHub, enfocados en resolver problemas reales de seguridad.</p>
+            
+            <div class="projects-grid">
+                <!-- Proyecto 1 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <span class="folder-icon">📁</span>
+                        <div class="project-links">
+                            <a href="https://github.com/CyberZenithAI/soc-l1-login-anomaly-analysis" target="_blank" rel="noopener" aria-label="Ver código en GitHub">GitHub</a>
+                        </div>
+                    </div>
+                    <h3>SOC L1 Login Anomaly Analysis</h3>
+                    <p>Detección y análisis de actividad sospechosa (fuerza bruta SSH) usando Wazuh SIEM. Incluye correlación de logs, clasificación de incidentes y workflow de escalamiento.</p>
+                    <div class="project-tech">
+                        <span>Wazuh</span>
+                        <span>Bash</span>
+                        <span>MITRE ATT&CK</span>
+                    </div>
+                </article>
+
+                <!-- Proyecto 2 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <span class="folder-icon">📁</span>
+                        <div class="project-links">
+                            <a href="https://github.com/CyberZenithAI/redteam-web-security-audit-iis-2026" target="_blank" rel="noopener" aria-label="Ver código en GitHub">GitHub</a>
+                        </div>
+                    </div>
+                    <h3>Red Team Web Security Audit (IIS)</h3>
+                    <p>Auditoría de seguridad Black Box sobre infraestructura web corporativa (IIS/ASP.NET). Identificación de vulnerabilidades críticas, análisis de superficie de ataque y reporte con matriz CVSS.</p>
+                    <div class="project-tech">
+                        <span>Burp Suite</span>
+                        <span>OWASP Top 10</span>
+                        <span>Nmap</span>
+                    </div>
+                </article>
+
+                <!-- Proyecto 3 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <span class="folder-icon">📁</span>
+                        <div class="project-links">
+                            <a href="https://github.com/CyberZenithAI/ThreatLens" target="_blank" rel="noopener" aria-label="Ver código en GitHub">GitHub</a>
+                        </div>
+                    </div>
+                    <h3>ThreatLens (Phishing Detection)</h3>
+                    <p>Plataforma de detección de phishing de nivel empresarial con inteligencia DNS, análisis de seguridad de correo electrónico y observabilidad en tiempo real.</p>
+                    <div class="project-tech">
+                        <span>HTML/JS</span>
+                        <span>Kubernetes</span>
+                        <span>DNS Intel</span>
+                    </div>
+                </article>
+
+                <!-- Proyecto 4 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <span class="folder-icon">📁</span>
+                        <div class="project-links">
+                            <a href="https://github.com/CyberZenithAI/windows-server-enterprise-lab" target="_blank" rel="noopener" aria-label="Ver código en GitHub">GitHub</a>
+                        </div>
+                    </div>
+                    <h3>Enterprise AD & Hardening Lab</h3>
+                    <p>Despliegue de Windows Server con Active Directory, GPO avanzadas, LAPS y BitLocker. Aplicación de CIS Benchmarks logrando 0 incidentes en simulaciones de Kerberoasting.</p>
+                    <div class="project-tech">
+                        <span>Windows Server</span>
+                        <span>CIS Benchmarks</span>
+                        <span>PowerShell</span>
+                    </div>
+                </article>
+
+                <!-- Proyecto 5 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <span class="folder-icon">📁</span>
+                        <div class="project-links">
+                            <a href="https://github.com/CyberZenithAI/osint-bugbounty-recon" target="_blank" rel="noopener" aria-label="Ver código en GitHub">GitHub</a>
+                        </div>
+                    </div>
+                    <h3>OSINT & Bug Bounty Recon</h3>
+                    <p>Metodología profesional de reconocimiento pasivo para Bug Bounty. Enumeración de activos, subdominios y análisis de superficie de ataque 100% ético.</p>
+                    <div class="project-tech">
+                        <span>OSINT</span>
+                        <span>Amass</span>
+                        <span>Shodan</span>
+                    </div>
+                </article>
+
+                <!-- Proyecto 6 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <span class="folder-icon">📁</span>
+                        <div class="project-links">
+                            <a href="https://github.com/CyberZenithAI/enterprise-network-lab-cisco" target="_blank" rel="noopener" aria-label="Ver código en GitHub">GitHub</a>
+                        </div>
+                    </div>
+                    <h3>Secure Network Infrastructure (Cisco)</h3>
+                    <p>Topología LAN/WAN corporativa con segmentación de 7+ VLANs, ACLs extendidas, DHCP Snooping y DAI. 99.9% de uptime en simulaciones de seguridad.</p>
+                    <div class="project-tech">
+                        <span>Cisco Packet Tracer</span>
+                        <span>VLAN/ACL</span>
+                        <span>OSPF</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiencia y Certificaciones -->
+    <section id="experience" class="section bg-darker">
+        <div class="container">
+            <h2 class="section-title"><span class="accent">#</span> Trayectoria & Certificaciones</h2>
             
             <div class="timeline">
                 <div class="timeline-item">
-                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2023 - Presente</div>
                     <div class="timeline-content">
-                        <h3>Ingeniería de Soporte TI</h3>
-                        <p class="institution"><strong>SENATI</strong> | En curso · 2026–2027</p>
-                        <p class="status"><i class="fas fa-clock"></i> 5.º de 6 semestres · Finalización prevista en 2027</p>
-                        <div class="courses">
-                            <h4>Cursos relevantes:</h4>
-                            <ul>
-                                <li><i class="fas fa-check"></i> Infraestructuras de Red</li>
-                                <li><i class="fas fa-check"></i> Seguridad Informática</li>
-                                <li><i class="fas fa-check"></i> Sistemas Operativos</li>
-                                <li><i class="fas fa-check"></i> Administración de Servidores</li>
-                                <li><i class="fas fa-check"></i> Virtualización</li>
-                                <li><i class="fas fa-check"></i> Ciberseguridad Avanzada</li>
-                                <li><i class="fas fa-check"></i> Análisis de Datos</li>
-                            </ul>
-                        </div>
+                        <h3>Investigador de Ciberseguridad & Purple Team Lab</h3>
+                        <h4>Independiente / SENATI</h4>
+                        <p>Diseño y operación continua de un entorno de laboratorio empresarial. Hardening de sistemas (CIS Benchmarks), simulación de ataques AD y creación de reglas de detección en Wazuh/Splunk mapeadas a MITRE ATT&CK.</p>
                     </div>
                 </div>
-
                 <div class="timeline-item">
-                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Feb 2026 - Abr 2026</div>
                     <div class="timeline-content">
-                        <h3>Red Hat Academy · Administración de Sistemas</h3>
-                        <p class="institution"><strong>Red Hat Academy</strong> | Noviembre de 2026</p>
-                        <p class="status"><i class="fas fa-check-circle"></i> Formación completada: System Administration I y System Administration II</p>
-                        <div class="courses">
-                            <h4>Formación:</h4>
-                            <ul>
-                                <li><i class="fas fa-check"></i> <strong>System Administration I</strong> · Fundamentos de administración de sistemas Linux.</li>
-                                <li><i class="fas fa-check"></i> <strong>System Administration II</strong> · Administración de sistemas Linux, según el contenido cursado.</li>
-                            </ul>
-                        </div>
+                        <h3>IT Support Engineer | Infrastructure & Endpoint Security</h3>
+                        <h4>TEAM SUPPORT SERVICES S.A.C (ASUS & ViewSonic)</h4>
+                        <p>Gestión de incidencias N1, optimización de flujos de trabajo ITSM y ejecución de proyectos de despliegue masivo (164 equipos para Universidad ESAN) y upgrades corporativos (BanBif).</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Oct 2025 - Dic 2025</div>
+                    <div class="timeline-content">
+                        <h3>IT Infrastructure Analyst | Systems & Network Support</h3>
+                        <h4>I.E. 7094 / CetPro Fe y Alegría 23</h4>
+                        <p>Soporte técnico integral, administración de activos TI, monitoreo básico de red y estructuración de roles dentro del equipo de soporte para reducir tiempos de respuesta.</p>
                     </div>
                 </div>
             </div>
-        </section>
-        
-        <!-- Sección de Certificaciones -->
-        <section id="certifications">
-            <h2 class="section-title"><i class="fas fa-certificate"></i> Certificaciones</h2>
-            
-            <!-- Certificaciones Cisco -->
-            <div class="platform-section">
-                <h3 class="platform-title">
-                    <i class="fas fa-network-wired"></i> Certificaciones Cisco
-                </h3>
-                
-                <div class="certifications-grid">
-                    <div class="certification-card">
-                        <div class="certification-header">
-                            <i class="fas fa-user-secret"></i>
-                            <h3>Ethical Hacking</h3>
-                            <span class="badge-completed">Completado</span>
-                        </div>
-                        <p>Fundamentos de pruebas de penetración y técnicas de hacking ético</p>
-                        <div class="skills-gained">
-                            <span class="skill-tag">Penetration Testing</span>
-                            <span class="skill-tag">Vulnerability Scanning</span>
-                            <span class="skill-tag">Security Assessment</span>
-                        </div>
-                    </div>
-                    
-                    <div class="certification-card">
-                        <div class="certification-header">
-                            <i class="fas fa-shield-alt"></i>
-                            <h3>Cybersecurity Essentials</h3>
-                            <span class="badge-completed">Completado</span>
-                        </div>
-                        <p>Principios fundamentales de seguridad de la información y ciberseguridad</p>
-                        <div class="skills-gained">
-                            <span class="skill-tag">Security Principles</span>
-                            <span class="skill-tag">Risk Management</span>
-                            <span class="skill-tag">Threat Landscape</span>
-                        </div>
-                    </div>
-                    
-                    <div class="certification-card">
-                        <div class="certification-header">
-                            <i class="fas fa-network-wired"></i>
-                            <h3>Networking Essentials</h3>
-                            <span class="badge-completed">Completado</span>
-                        </div>
-                        <p>Configuración y administración de redes con equipos Cisco</p>
-                        <div class="skills-gained">
-                            <span class="skill-tag">Network Fundamentals</span>
-                            <span class="skill-tag">IP Addressing</span>
-                            <span class="skill-tag">Network Protocols</span>
-                        </div>
-                    </div>
-                    
-                    <div class="certification-card">
-                        <div class="certification-header">
-                            <i class="fas fa-microchip"></i>
-                            <h3>IoT Fundamentals</h3>
-                            <span class="badge-completed">Completado</span>
-                        </div>
-                        <p>Fundamentos de Internet de las Cosas y dispositivos conectados</p>
-                        <div class="skills-gained">
-                            <span class="skill-tag">IoT Security</span>
-                            <span class="skill-tag">Connected Devices</span>
-                            <span class="skill-tag">Network Protocols</span>
-                        </div>
-                    </div>
-                    
-                    <div class="certification-card">
-                        <div class="certification-header">
-                            <i class="fab fa-linux"></i>
-                            <h3>Linux Essentials</h3>
-                            <span class="badge-completed">Completado</span>
-                        </div>
-                        <p>Administración básica de sistemas Linux y línea de comandos</p>
-                        <div class="skills-gained">
-                            <span class="skill-tag">Linux CLI</span>
-                            <span class="skill-tag">System Administration</span>
-                            <span class="skill-tag">Bash Scripting</span>
-                        </div>
-                    </div>
-                    
-                    <div class="certification-card">
-                        <div class="certification-header">
-                            <i class="fas fa-laptop"></i>
-                            <h3>Endpoint Security</h3>
-                            <span class="badge-completed">Completado</span>
-                        </div>
-                        <p>Protección de dispositivos finales y políticas de seguridad</p>
-                        <div class="skills-gained">
-                            <span class="skill-tag">Endpoint Protection</span>
-                            <span class="skill-tag">Device Security</span>
-                            <span class="skill-tag">Security Policies</span>
-                        </div>
-                    </div>
-                    
-                    <div class="certification-card">
-                        <div class="certification-header">
-                            <i class="fas fa-robot"></i>
-                            <h3>Introduction to Modern AI</h3>
-                            <span class="badge-completed">Completado</span>
-                        </div>
-                        <p>Fundamentos de Inteligencia Artificial, chatbots y computer vision</p>
-                        <div class="skills-gained">
-                            <span class="skill-tag">AI Fundamentals</span>
-                            <span class="skill-tag">Machine Learning</span>
-                            <span class="skill-tag">Security Analytics</span>
-                        </div>
-                    </div>
-                    
-                    <div class="certification-card">
-                        <div class="certification-header">
-                            <i class="fas fa-network-wired"></i>
-                            <h3>Networking Devices and Initial Configuration</h3>
-                            <span class="badge-completed">Completado</span>
-                        </div>
-                        <p>Configuración inicial de dispositivos de red y fundamentos de routing</p>
-                        <div class="skills-gained">
-                            <span class="skill-tag">Device Configuration</span>
-                            <span class="skill-tag">Routing Protocols</span>
-                            <span class="skill-tag">Switch Configuration</span>
-                        </div>
-                    </div>
-                    
-                    <div class="certification-card highlight-certification">
-                        <div class="certification-header">
-                            <i class="fas fa-user-shield"></i>
-                            <h3>Junior Cybersecurity Analyst</h3>
-                            <span class="badge-progress">En Progreso</span>
-                        </div>
-                        <p><strong>Carrera completa de 6 cursos</strong> - 4 completados, 2 en progreso</p>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 67%">67%</div>
-                        </div>
-                        <div class="skills-gained">
-                            <span class="skill-tag">Security Operations</span>
-                            <span class="skill-tag">Threat Analysis</span>
-                            <span class="skill-tag">Incident Handling</span>
-                            <span class="skill-tag">Network Security</span>
-                            <span class="skill-tag">Vulnerability Assessment</span>
-                            <span class="skill-tag">Security Monitoring</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Certificaciones Security Blue Team -->
-            <div class="platform-section">
-                <h3 class="platform-title">
-                    <i class="fas fa-shield-alt"></i> Certificaciones Security Blue Team
-                </h3>
-                <p class="platform-description">
-                    Formación especializada en ciberseguridad defensiva y ofensiva, enfocada en metodologías prácticas 
-                    de pruebas de penetración e inteligencia de fuentes abiertas para investigaciones de seguridad.
-                </p>
-                
-                <div class="letsdefend-badges">
-                    <div class="badge-card">
-                        <div class="badge-icon">
-                            <i class="fas fa-bug"></i>
-                        </div>
-                        <div class="badge-content">
-                            <h4>Introduction to Pentesting</h4>
-                            <p class="badge-description">Fundamentos de pruebas de penetración, metodologías y herramientas esenciales para evaluaciones de seguridad</p>
-                            <div class="badge-meta">
-                                <span class="badge-platform">Security Blue Team</span>
-                                <span class="badge-level">Básico-Intermedio</span>
-                            </div>
-                            <div class="badge-skills">
-                                <span class="badge-skill">Pentesting Methodology</span>
-                                <span class="badge-skill">Vulnerability Assessment</span>
-                                <span class="badge-skill">Security Testing</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="badge-card">
-                        <div class="badge-icon">
-                            <i class="fas fa-search"></i>
-                        </div>
-                        <div class="badge-content">
-                            <h4>Introduction to OSINT</h4>
-                            <p class="badge-description">Técnicas de inteligencia de fuentes abiertas para investigaciones de seguridad y recolección de información</p>
-                            <div class="badge-meta">
-                                <span class="badge-platform">Security Blue Team</span>
-                                <span class="badge-level">Intermedio</span>
-                            </div>
-                            <div class="badge-skills">
-                                <span class="badge-skill">Open Source Intelligence</span>
-                                <span class="badge-skill">Digital Investigation</span>
-                                <span class="badge-skill">Information Gathering</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Certificaciones Clasefix -->
-            <div class="platform-section">
-                <h3 class="platform-title">
-                    <i class="fas fa-chart-line"></i> Certificaciones Clasefix
-                </h3>
-                <p class="platform-description">
-                    Certificaciones especializadas en análisis de datos y herramientas de productividad, 
-                    complementando mi perfil técnico en ciberseguridad con habilidades de business intelligence.
-                </p>
-                
-                <div class="letsdefend-badges">
-                    <div class="badge-card">
-                        <div class="badge-icon">
-                            <i class="fas fa-chart-bar"></i>
-                        </div>
-                        <div class="badge-content">
-                            <h4>Power BI</h4>
-                            <p class="badge-description">Introducción al análisis de datos, creación de dashboards básicos y business intelligence</p>
-                            <div class="badge-meta">
-                                <span class="badge-platform">Clasefix</span>
-                                <span class="badge-level">Básico</span>
-                            </div>
-                            <div class="badge-skills">
-                                <span class="badge-skill">Data Visualization</span>
-                                <span class="badge-skill">Dashboards</span>
-                                <span class="badge-skill">Business Intelligence</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="badge-card">
-                        <div class="badge-icon">
-                            <i class="fas fa-file-excel"></i>
-                        </div>
-                        <div class="badge-content">
-                            <h4>Excel Avanzado</h4>
-                            <p class="badge-description">Dominio de funciones avanzadas, macros, tablas dinámicas y análisis de datos complejos</p>
-                            <div class="badge-meta">
-                                <span class="badge-platform">Clasefix</span>
-                                <span class="badge-level">Avanzado</span>
-                            </div>
-                            <div class="badge-skills">
-                                <span class="badge-skill">Macros</span>
-                                <span class="badge-skill">Power Query</span>
-                                <span class="badge-skill">Tablas Dinámicas</span>
-                                <span class="badge-skill">Funciones Avanzadas</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Insignias LetsDefend -->
-            <div class="platform-section">
-                <h3 class="platform-title">
-                    <i class="fas fa-shield-virus"></i> Insignias LetsDefend
-                </h3>
-                <p class="platform-description">
-                    Certificaciones prácticas en operaciones SOC que validan habilidades hands-on en análisis de amenazas, 
-                    respuesta a incidentes y forense digital mediante entrenamiento en entorno real.
-                </p>
-                
-                <div class="letsdefend-badges">
-                    <div class="badge-card">
-                        <div class="badge-icon">
-                            <i class="fas fa-user-shield"></i>
-                        </div>
-                        <div class="badge-content">
-                            <h4>SOC Analyst</h4>
-                            <p class="badge-description">Operaciones fundamentales de Security Operations Center y monitoreo de seguridad</p>
-                            <div class="badge-meta">
-                                <span class="badge-platform">LetsDefend</span>
-                                <span class="badge-level">Básico</span>
-                            </div>
-                            <div class="badge-skills">
-                                <span class="badge-skill">SOC Operations</span>
-                                <span class="badge-skill">Security Monitoring</span>
-                                <span class="badge-skill">Incident Triage</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="badge-card">
-                        <div class="badge-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="badge-content">
-                            <h4>Phishing Analysis</h4>
-                            <p class="badge-description">Identificación y análisis avanzado de campañas de phishing y técnicas de ingeniería social</p>
-                            <div class="badge-meta">
-                                <span class="badge-platform">LetsDefend</span>
-                                <span class="badge-level">Intermedio</span>
-                            </div>
-                            <div class="badge-skills">
-                                <span class="badge-skill">Email Forensics</span>
-                                <span class="badge-skill">Threat Intelligence</span>
-                                <span class="badge-skill">Social Engineering</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="badge-card">
-                        <div class="badge-icon">
-                            <i class="fas fa-file-code"></i>
-                        </div>
-                        <div class="badge-content">
-                            <h4>Network Forensics</h4>
-                            <p class="badge-description">Análisis forense de tráfico de red PCAP para investigaciones de seguridad</p>
-                            <div class="badge-meta">
-                                <span class="badge-platform">LetsDefend</span>
-                                <span class="badge-level">Intermedio</span>
-                            </div>
-                            <div class="badge-skills">
-                                <span class="badge-skill">PCAP Analysis</span>
-                                <span class="badge-skill">Network Protocols</span>
-                                <span class="badge-skill">Traffic Investigation</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="badge-card">
-                        <div class="badge-icon">
-                            <i class="fas fa-chart-line"></i>
-                        </div>
-                        <div class="badge-content">
-                            <h4>Threat Detection</h4>
-                            <p class="badge-description">Creación y gestión de reglas Sigma para detección proactiva de amenazas</p>
-                            <div class="badge-meta">
-                                <span class="badge-platform">LetsDefend</span>
-                                <span class="badge-level">Intermedio</span>
-                            </div>
-                            <div class="badge-skills">
-                                <span class="badge-skill">Sigma Rules</span>
-                                <span class="badge-skill">Threat Hunting</span>
-                                <span class="badge-skill">YAML</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="badge-card">
-                        <div class="badge-icon">
-                            <i class="fas fa-network-wired"></i>
-                        </div>
-                        <div class="badge-content">
-                            <h4>Security Fundamentals</h4>
-                            <p class="badge-description">Fundamentos esenciales de redes y seguridad para operaciones SOC</p>
-                            <div class="badge-meta">
-                                <span class="badge-platform">LetsDefend</span>
-                                <span class="badge-level">Básico</span>
-                            </div>
-                            <div class="badge-skills">
-                                <span class="badge-skill">Network Basics</span>
-                                <span class="badge-skill">Security Concepts</span>
-                                <span class="badge-skill">Protocol Analysis</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="platform-cta">
-                    <p>¿Quieres ver mis progresos y puntuaciones en LetsDefend?</p>
-                    <a href="https://app.letsdefend.io/user/hackerpro" class="btn-secondary" target="_blank" rel="noopener noreferrer">
-                        <i class="fas fa-external-link-alt"></i> Ver Perfil LetsDefend
-                    </a>
-                </div>
-            </div>
-            
-            <div class="certifications-cta">
-                <p>¿Interesado en ver mis certificados oficiales?</p>
-                <a href="#contact" class="btn-primary">Solicitar Verificación</a>
-            </div>
-        </section>
-        
-        <!-- Sección Habilidades mejorada -->
-        <section id="skills">
-            <h2 class="section-title"><i class="fas fa-laptop-code"></i> Habilidades Técnicas</h2>
-            
-            <div class="skills-categories">
-                <div class="category">
-                    <h3><i class="fas fa-network-wired"></i> Redes y Infraestructura</h3>
-                    <div class="skills-list">
-                        <div class="skill-item">
-                            <span class="skill-name">Cisco Packet Tracer</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="85"></div>
-                                <span class="level-text">Intermedio-Avanzado</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Configuración de Routers/Switches</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="80"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">DNS y DHCP</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="75"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">VLANs y Segmentación</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="80"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="category">
-                    <h3><i class="fas fa-shield-alt"></i> Ciberseguridad Ofensiva</h3>
-                    <div class="skills-list">
-                        <div class="skill-item">
-                            <span class="skill-name">Nmap & Reconocimiento</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="82"></div>
-                                <span class="level-text">Intermedio-Avanzado</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Metasploit Framework</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="78"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Burp Suite & Web App Testing</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="75"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">SQL Injection & SQLMap</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="80"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Kali Linux & Herramientas</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="85"></div>
-                                <span class="level-text">Intermedio-Avanzado</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Password Cracking (John/Hashcat)</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="72"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Directory Enumeration (Dirb/Gobuster)</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="78"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">OSINT & Information Gathering</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="75"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="category">
-                    <h3><i class="fas fa-user-shield"></i> Ciberseguridad Defensiva</h3>
-                    <div class="skills-list">
-                        <div class="skill-item">
-                            <span class="skill-name">Wireshark & Análisis de Tráfico</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="80"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Splunk SIEM & Monitoring</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="75"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Wazuh & HIDS</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="70"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Nessus & Vulnerability Scanning</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="75"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">LetsDefend & SOC Operations</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="82"></div>
-                                <span class="level-text">Intermedio-Avanzado</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Suricata & Snort IDS/IPS</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="70"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="category">
-                    <h3><i class="fas fa-robot"></i> Inteligencia Artificial & Automatización</h3>
-                    <div class="skills-list">
-                        <div class="skill-item">
-                            <span class="skill-name">Prompt Engineering & Chatbots</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="78"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">AI para Análisis de Seguridad</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="70"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Computer Vision Básico</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="65"></div>
-                                <span class="level-text">Básico-Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Automatización de Pentesting</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="72"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="category">
-                    <h3><i class="fas fa-chart-bar"></i> Análisis de Datos & Business Intelligence</h3>
-                    <div class="skills-list">
-                        <div class="skill-item">
-                            <span class="skill-name">Power BI & Dashboards</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="70"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Excel Avanzado & Macros</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="85"></div>
-                                <span class="level-text">Intermedio-Avanzado</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Análisis de Datos de Seguridad</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="80"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Tablas Dinámicas & Power Query</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="82"></div>
-                                <span class="level-text">Intermedio-Avanzado</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="category">
-                    <h3><i class="fas fa-server"></i> Sistemas & Administración</h3>
-                    <div class="skills-list">
-                        <div class="skill-item">
-                            <span class="skill-name">Windows Server 2016</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="80"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Active Directory & GPO</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="78"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Linux (Kali/Ubuntu)</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="82"></div>
-                                <span class="level-text">Intermedio-Avanzado</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Docker & Contenedores</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="70"></div>
-                                <span class="level-text">Intermedio</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="category">
-                    <h3><i class="fas fa-language"></i> Idiomas</h3>
-                    <div class="skills-list">
-                        <div class="skill-item">
-                            <span class="skill-name">Español</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="100"></div>
-                                <span class="level-text">Nativo</span>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Inglés Técnico</span>
-                            <div class="skill-level">
-                                <div class="level-bar" data-level="75"></div>
-                                <span class="level-text">A2 EFSET</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-<!-- Sección Proyectos v1 -->
-<section id="projects">
-    <h2 class="section-title"><i class="fas fa-project-diagram"></i> Proyectos Prácticos</h2>
-    
-    <div class="projects-grid">
-        <div class="project-card featured">
-            <div class="project-badge">Destacado</div>
-            <div class="project-header">
-                <h3 class="project-title">Simulador de Redes Corporativas con Cisco Packet Tracer</h3>
-                <p class="project-subtitle">Infraestructura LAN/WAN segura con segmentación VLAN y políticas de seguridad avanzadas - Nivel Básico e Intermedio</p>
-            </div>
-            <div class="project-body">
-                <div class="project-image">
-                    <img src="assets/img/project-network.png" alt="Simulador de Redes Cisco Packet Tracer" loading="lazy">
-                </div>
-                <div class="tools-used">
-                    <h4>Tecnologías implementadas:</h4>
-                    <div class="tools-list">
-                        <span class="tool">Cisco Packet Tracer</span>
-                        <span class="tool">Routers ISR4321</span>
-                        <span class="tool">Switches 2960 & 3650</span>
-                        <span class="tool">VLANs Avanzadas</span>
-                        <span class="tool">DNS & DHCP</span>
-                        <span class="tool">ACL Security</span>
-                        <span class="tool">Wireless Access Points</span>
-                    </div>
-                </div>
-                
-                <div class="achievements">
-                    <h4>Resultados y Logros Técnicos:</h4>
-                    <ul>
-                        <li><i class="fas fa-check-circle"></i> <strong>Topología escalable</strong> con conectividad total entre 15+ dispositivos (Servidores, PCs, Laptops, Tablets)</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>Segmentación avanzada</strong> mediante VLANs para departamentos críticos de consultoría TI</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>Políticas ACL</strong> implementadas para control de tráfico entre segmentos de red</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>Servicios integrados</strong> DNS corporativo, servidor web y DHCP centralizado</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>Configuración wireless</strong> con Access Point para dispositivos móviles y laptops</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>Conectividad completa</strong> entre todos los dispositivos de la infraestructura</li>
-                    </ul>
-                </div>
-                
-                <div class="project-resources">
-                    <a href="assets/docs/Informe_Red_Cisco_Parket_Tercer.pdf" class="resource-btn" target="_blank">
-                        <i class="fas fa-file-pdf"></i> Documentación Técnica
-                    </a>
-                    <a href="assets/docs/Red_Corporativa.pkt" class="resource-btn" download>
-                        <i class="fas fa-download"></i> Topología .pkt
-                    </a>
+
+            <div class="certifications">
+                <h3>🏆 Certificaciones Clave</h3>
+                <div class="cert-grid">
+                    <span class="cert-badge">Cisco CyberOps Associate</span>
+                    <span class="cert-badge">Red Hat System Admin I & II (RH124/RH134)</span>
+                    <span class="cert-badge">LetsDefend: SOC Analyst & Network Forensics</span>
+                    <span class="cert-badge">Security Blue Team: Intro to Pentesting & Vulnerability Mgmt</span>
+                    <span class="cert-badge">UNI: Ethical Hacking (C|EH), Pentesting Web (C|PW), CyberSOC + IA</span>
+                    <span class="cert-badge">ISO 27001 Fundamentals + IA</span>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="project-card">
-            <div class="project-header">
-                <h3 class="project-title">Infraestructura Corporativa Windows Server 2016</h3>
-                <p class="project-subtitle">Dominio Active Directory con políticas GPO avanzadas y servicios enterprise</p>
-            </div>
-            <div class="project-body">
-                <div class="project-image">
-                    <img src="assets/img/project-windows-server.png" alt="Windows Server 2016 Infrastructure" loading="lazy">
-                </div>
-                <div class="tools-used">
-                    <h4>Tecnologías implementadas:</h4>
-                    <div class="tools-list">
-                        <span class="tool">Windows Server 2016</span>
-                        <span class="tool">Active Directory</span>
-                        <span class="tool">Group Policy Objects</span>
-                        <span class="tool">DNS & DHCP</span>
-                        <span class="tool">FTP Seguro</span>
-                        <span class="tool">Windows 10 Clients</span>
-                    </div>
-                </div>
-                
-                <div class="achievements">
-                    <h4>Resultados y Logros Técnicos:</h4>
-                    <ul>
-                        <li><i class="fas fa-check-circle"></i> <strong>Dominio corporativo</strong> con 20+ usuarios y políticas de seguridad centralizadas</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>GPO avanzadas</strong> para hardening de estaciones de trabajo Windows 10</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>Servidor FTP seguro</strong> con autenticación AD y cifrado SSL/TLS</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>Auditoría integral</strong> de eventos de seguridad y acceso a recursos</li>
-                        <li><i class="fas fa-check-circle"></i> <strong>Backup automatizado</strong> de configuración de dominio y políticas</li>
-                    </ul>
-                </div>
-                
-                <div class="project-resources">
-                    <a href="assets/docs/Informe_Server_Windows_2016.pdf" class="resource-btn" target="_blank">
-                        <i class="fas fa-file-pdf"></i> Documentación Técnica
-                    </a>
-                </div>
+    <!-- Contacto -->
+    <section id="contact" class="section">
+        <div class="container contact-container">
+            <h2 class="section-title"><span class="accent">#</span> Iniciemos una Conversación</h2>
+            <p class="contact-text">
+                Si eres un reclutador, CISO o líder técnico buscando un perfil con visión integral (Purple Team), disposición para aprender y documentación rigurosa, me encantaría conectar. No te pediré trabajo directamente, te pediré una conversación sobre cómo puedo aportar valor a tu equipo.
+            </p>
+            <div class="contact-links">
+                <a href="mailto:webdev.student123@outlook.com" class="contact-btn">
+                    <span>📧</span> webdev.student123@outlook.com
+                </a>
+                <a href="https://www.linkedin.com/in/joaquin-ocampo" target="_blank" rel="noopener" class="contact-btn">
+                    <span>💼</span> LinkedIn
+                </a>
+                <a href="https://github.com/CyberZenithAI" target="_blank" rel="noopener" class="contact-btn">
+                    <span>💻</span> GitHub
+                </a>
             </div>
         </div>
-    </div>
-    
-    <div class="projects-cta">
-        <h3>¿Interesado en ver estos proyectos en acción?</h3>
-        <p>Puedo proporcionar demostraciones en vivo o revisar los detalles técnicos específicos.</p>
-        <a href="#contact" class="btn-primary">Solicitar Demostración</a>
-    </div>
-</section>
-        
-        <!-- Formulario de contacto mejorado -->
-        <section id="contact">
-            <h2 class="section-title"><i class="fas fa-envelope"></i> Contacto</h2>
-            
-            <div class="contact-container">
-                <div class="contact-intro">
-                    <h2>¿Listo para colaborar?</h2>
-                    <p>Estoy buscando <strong>oportunidades de prácticas profesionales</strong> o <strong>proyectos desafiantes</strong> donde pueda aplicar mis habilidades en redes, ciberseguridad, análisis de datos e inteligencia artificial. Si necesitas un profesional apasionado y en constante aprendizaje, hablemos.</p>
-                    
-                    <div class="contact-highlights">
-                        <div class="highlight-item">
-                            <i class="fas fa-bolt"></i>
-                            <div>
-                                <h4>Disponibilidad Inmediata</h4>
-                                <p>Para prácticas o proyectos part-time</p>
-                            </div>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-rocket"></i>
-                            <div>
-                                <h4>Aprendizaje Rápido</h4>
-                                <p>Capacidad de adaptación a nuevas tecnologías</p>
-                            </div>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-chart-bar"></i>
-                            <div>
-                                <h4>Análisis de Datos</h4>
-                                <p>Habilidades en Power BI y Excel Avanzado</p>
-                            </div>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-robot"></i>
-                            <div>
-                                <h4>Inteligencia Artificial</h4>
-                                <p>Conocimientos en AI aplicada a seguridad</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="form-section">
-                    <h2 class="form-title"><i class="fas fa-paper-plane"></i> Envíame un Mensaje</h2>
-                    
-                    <form class="contact-form" action="https://formspree.io/f/xandooww" method="POST" id="contact-form">
-                        <!-- Campos ocultos de Formspree -->
-                        <input type="hidden" name="_subject" value="Nuevo mensaje desde Portafolio - Joaquín Ocampo" />
-                        <input type="hidden" name="_next" value="https://cyberzenithai.github.io/CyberShield-Portfolio/gracias.html" />
-                        <input type="text" name="_gotcha" class="form-trap" tabindex="-1" autocomplete="off" />
-                        <input type="hidden" name="_replyto" id="email-reply" />
+    </section>
 
-                        <div class="form-group">
-                            <label for="name">Nombre completo *</label>
-                            <input type="text" id="name" name="name" placeholder="Ingresa tu nombre completo" required minlength="2">
-                            <div class="error-message" id="name-error"></div>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="email">Correo electrónico *</label>
-                            <input type="email" id="email" name="email" placeholder="ejemplo@empresa.com" required 
-                                  >
-                            <div class="error-message" id="email-error"></div>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="company">Empresa / Institución</label>
-                            <input type="text" id="company" name="company" placeholder="¿En qué empresa/organización trabajas?">
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="subject">Asunto *</label>
-                            <select id="subject" name="subject" required>
-                                <option value="" disabled selected>Selecciona el motivo de tu mensaje</option>
-                                <option value="practicas">Oportunidad de Prácticas</option>
-                                <option value="proyecto">Propuesta de Proyecto</option>
-                                <option value="colaboracion">Colaboración Técnica</option>
-                                <option value="consulta">Consulta Técnica</option>
-                                <option value="powerbi">Consulta sobre Power BI</option>
-                                <option value="cisco">Consulta sobre Cisco Academy</option>
-                                <option value="letsdefend">Consulta sobre LetsDefend</option>
-                                <option value="securityblueteam">Consulta sobre Security Blue Team</option>
-                                <option value="otro">Otro</option>
-                            </select>
-                            <div class="error-message" id="subject-error"></div>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="message">Mensaje *</label>
-                            <textarea id="message" name="message" rows="6" placeholder="Describe tu propuesta, consulta o interés en colaborar..." required minlength="10" maxlength="1000"></textarea>
-                            <div class="form-footer">
-                                <div id="word-counter" class="word-counter">0/1000 caracteres</div>
-                                <div class="char-limit">Máximo 1000 caracteres</div>
-                            </div>
-                            <div class="error-message" id="message-error"></div>
-                        </div>
-                        
-                        <button type="submit" class="btn-submit" id="submit-btn">
-                            <i class="fas fa-paper-plane"></i> Enviar mensaje
-                            <div class="loading-spinner" id="loading-spinner"></div>
-                        </button>
-                        
-                        <div id="form-status" class="form-status"></div>
-                    </form>
-                </div>
-            </div>
-            
-            <div class="contact-alternative">
-                <h3>Otras formas de contactarme</h3>
-                <div class="alternative-contacts">
-                    <div class="alt-contact">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h4>Correo Electrónico</h4>
-                            <p>webdev.student123@outlook.com</p>
-                            <a href="mailto:webdev.student123@outlook.com">Enviar correo</a>
-                        </div>
-                    </div>
-                    <div class="alt-contact">
-                        <i class="fab fa-linkedin"></i>
-                        <div>
-                            <h4>LinkedIn</h4>
-                            <p>Conectemos profesionalmente</p>
-                            <a href="https://www.linkedin.com/in/joaqunin-ocampo-cibersecurity" target="_blank" rel="noopener noreferrer">Ver perfil</a>
-                        </div>
-                    </div>
-                    <div class="alt-contact">
-                        <i class="fas fa-shield-virus"></i>
-                        <div>
-                            <h4>LetsDefend</h4>
-                            <p>Mi perfil en la plataforma</p>
-                            <a href="https://app.letsdefend.io/user/joaquin-ocampo" target="_blank" rel="noopener noreferrer">Ver perfil</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-    
-    <footer>
-        <div class="footer-content">
-            <div class="footer-main">
-                <div class="footer-brand">
-                    <h3>Joaquín Ocampo</h3>
-                    <p>Estudiante de Ingeniería de Soporte TI<br>Especialista en Redes, Ciberseguridad y Análisis de Datos</p>
-                </div>
-                
-                <div class="footer-links">
-                    <div class="link-group">
-                        <h4>Navegación</h4>
-                        <a href="#about">Sobre Mí</a>
-                        <a href="#education">Formación</a>
-                        <a href="#certifications">Certificaciones</a>
-                        <a href="#skills">Habilidades</a>
-                    </div>
-                    <div class="link-group">
-                        <h4>Proyectos</h4>
-                        <a href="#projects">Todos los Proyectos</a>
-                        <a href="#projects">SOC HomeLab</a>
-                        <a href="#projects">Redes Cisco</a>
-                        <a href="#projects">Power BI</a>
-                    </div>
-                    <div class="link-group">
-                        <h4>Conectar</h4>
-                        <a href="#contact">Contacto</a>
-                        <a href="assets/docs/CV_Joaquin-ocampo.pdf" download>Descargar CV</a>
-                        <a href="https://www.linkedin.com/in/joaqunin-ocampo-cibersecurity" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                        <a href="https://app.letsdefend.io/user/joaquin-ocampo" target="_blank" rel="noopener noreferrer">LetsDefend</a>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="footer-bottom">
-                <div class="security-badge">
-                    <i class="fas fa-shield-alt"></i> Sitio desarrollado con medidas de seguridad avanzadas
-                </div>
-                
-                <div class="copyright">
-                    &copy; 2026 Joaquín Ocampo. Todos los derechos reservados. | Portafolio optimizado
-                </div>
-            </div>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Joaquin Ocampo. Desarrollado con HTML, CSS y JS puro. Máxima seguridad y rendimiento.</p>
+            <p class="footer-small">Diseñado para ser indexado por Google, LinkedIn y la Comunidad Global de Ciberseguridad.</p>
         </div>
     </footer>
 
-    <div class="back-to-top" id="backToTop" aria-label="Volver arriba">
-        <i class="fas fa-arrow-up"></i>
-    </div>
-    
-    <script src="assets/js/01-app.js" defer></script>
-    <script src="assets/js/02-contact.js" defer></script>
-    <script src="assets/js/03-security.js" defer></script>
+    <script src="script.js"></script>
 </body>
 </html>
